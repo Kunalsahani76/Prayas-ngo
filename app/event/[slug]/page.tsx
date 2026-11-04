@@ -10,6 +10,26 @@ const eventDetails: Record<string, {
   description: string;
   images: { src: string; title: string }[];
 }> = {
+  "career-counselling-govt-girls-school-johripur-delhi": {
+    title: "Career Counselling session at Govt Girls School, Johripur, Delhi",
+    date: "November 2026",
+    location: "Govt Girls School, Johripur, Delhi",
+    description: "A career counselling session at Govt Girls School, Johripur, Delhi.",
+    images: [
+      { src: "/event/Updated%20Nov/Career%20Counselling%20session%20at%20Govt%20Girls%20School%2C%20Johripur%2C%20Delhi/12.jpg", title: "Career Counselling session at Govt Girls School, Johripur, Delhi" },
+      { src: "/event/Updated%20Nov/Career%20Counselling%20session%20at%20Govt%20Girls%20School%2C%20Johripur%2C%20Delhi/1.jpeg", title: "Career Counselling session at Govt Girls School, Johripur, Delhi" },
+      { src: "/event/Updated%20Nov/Career%20Counselling%20session%20at%20Govt%20Girls%20School%2C%20Johripur%2C%20Delhi/2.jpeg", title: "Career Counselling session at Govt Girls School, Johripur, Delhi" },
+      { src: "/event/Updated%20Nov/Career%20Counselling%20session%20at%20Govt%20Girls%20School%2C%20Johripur%2C%20Delhi/3.jpeg", title: "Career Counselling session at Govt Girls School, Johripur, Delhi" },
+      { src: "/event/Updated%20Nov/Career%20Counselling%20session%20at%20Govt%20Girls%20School%2C%20Johripur%2C%20Delhi/4.jpeg", title: "Career Counselling session at Govt Girls School, Johripur, Delhi" },
+      { src: "/event/Updated%20Nov/Career%20Counselling%20session%20at%20Govt%20Girls%20School%2C%20Johripur%2C%20Delhi/5.jpeg", title: "Career Counselling session at Govt Girls School, Johripur, Delhi" },
+      { src: "/event/Updated%20Nov/Career%20Counselling%20session%20at%20Govt%20Girls%20School%2C%20Johripur%2C%20Delhi/6.jpeg", title: "Career Counselling session at Govt Girls School, Johripur, Delhi" },
+      { src: "/event/Updated%20Nov/Career%20Counselling%20session%20at%20Govt%20Girls%20School%2C%20Johripur%2C%20Delhi/7.jpeg", title: "Career Counselling session at Govt Girls School, Johripur, Delhi" },
+      { src: "/event/Updated%20Nov/Career%20Counselling%20session%20at%20Govt%20Girls%20School%2C%20Johripur%2C%20Delhi/8.jpeg", title: "Career Counselling session at Govt Girls School, Johripur, Delhi" },
+      { src: "/event/Updated%20Nov/Career%20Counselling%20session%20at%20Govt%20Girls%20School%2C%20Johripur%2C%20Delhi/9.jpeg", title: "Career Counselling session at Govt Girls School, Johripur, Delhi" },
+      { src: "/event/Updated%20Nov/Career%20Counselling%20session%20at%20Govt%20Girls%20School%2C%20Johripur%2C%20Delhi/10.jpeg", title: "Career Counselling session at Govt Girls School, Johripur, Delhi" },
+      { src: "/event/Updated%20Nov/Career%20Counselling%20session%20at%20Govt%20Girls%20School%2C%20Johripur%2C%20Delhi/11.jpeg", title: "Career Counselling session at Govt Girls School, Johripur, Delhi" },
+    ],
+  },
   "interactive-session-chhaya-public-school-ghaziabad": {
     title: "Interactive session with students @ Chhaya Public School, Ghaziabad",
     date: "October 2026",

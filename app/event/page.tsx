@@ -13,6 +13,15 @@ import { title } from "node:process";
 
 const events = [
   {
+    image: '/event/Updated%20Nov/Career%20Counselling%20session%20at%20Govt%20Girls%20School%2C%20Johripur%2C%20Delhi/1.jpeg',
+    imagePosition: 'center',
+    title: 'Career Counselling session at Govt Girls School, Johripur, Delhi',
+    date: 'November 2026',
+    location: 'Govt Girls School, Johripur, Delhi',
+    slug: 'career-counselling-govt-girls-school-johripur-delhi',
+    hasDetails: true,
+  },
+  {
     image: '/event/Updated%20Oct/Session%20on%20holistic%20development%20at%20Govt%20Girls%20School%2C%20Chandni%20Chowk%2C%20Delhi/1.jpeg',
     imagePosition: 'center',
     title: 'Session on holistic development at Govt Girls School, Chandni Chowk, Delhi',
