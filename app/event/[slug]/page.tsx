@@ -10,6 +10,18 @@ const eventDetails: Record<string, {
   description: string;
   images: { src: string; title: string }[];
 }> = {
+  "session-at-lotus-krishna-vidya-bhawan-nov-2026": {
+    title: "Session at Lotus Krishna Vidya Bhawan",
+    date: "10/11/2026",
+    location: "Lotus Krishna Vidya Bhawan",
+    description: "A session at Lotus Krishna Vidya Bhawan.",
+    images: [
+      { src: "/event/Updated%20Nov/Session%20at%20Lotus%20Krishna%20Vidya%20Bhawan/Img-1.jpeg", title: "Session at Lotus Krishna Vidya Bhawan" },
+      { src: "/event/Updated%20Nov/Session%20at%20Lotus%20Krishna%20Vidya%20Bhawan/Img-2.jpeg", title: "Session at Lotus Krishna Vidya Bhawan" },
+      { src: "/event/Updated%20Nov/Session%20at%20Lotus%20Krishna%20Vidya%20Bhawan/Img-3.jpeg", title: "Session at Lotus Krishna Vidya Bhawan" },
+      { src: "/event/Updated%20Nov/Session%20at%20Lotus%20Krishna%20Vidya%20Bhawan/Img-4.jpeg", title: "Session at Lotus Krishna Vidya Bhawan" },
+    ],
+  },
   "career-counselling-govt-girls-school-johripur-delhi": {
     title: "Career Counselling session at Govt Girls School, Johripur, Delhi",
     date: "November 2026",

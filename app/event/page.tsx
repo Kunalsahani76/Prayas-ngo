@@ -13,6 +13,15 @@ import { title } from "node:process";
 
 const events = [
   {
+    image: '/event/Updated%20Nov/Session%20at%20Lotus%20Krishna%20Vidya%20Bhawan/Img-1.jpeg',
+    imagePosition: 'center',
+    title: 'Session at Lotus Krishna Vidya Bhawan',
+    date: '10/11/2026',
+    location: 'Lotus Krishna Vidya Bhawan',
+    slug: 'session-at-lotus-krishna-vidya-bhawan-nov-2026',
+    hasDetails: true,
+  },
+  {
     image: '/event/Updated%20Nov/Career%20Counselling%20session%20at%20Govt%20Girls%20School%2C%20Johripur%2C%20Delhi/1.jpeg',
     imagePosition: 'center',
     title: 'Career Counselling session at Govt Girls School, Johripur, Delhi',
