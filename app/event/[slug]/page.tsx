@@ -10,9 +10,29 @@ const eventDetails: Record<string, {
   description: string;
   images: { src: string; title: string }[];
 }> = {
+  "preparatipn-for-annual-day-play-of-aid-noida": {
+    title: "Preparatipn for annual day play of AID Noida",
+    date: "20/11/2019",
+    location: "AID Noida",
+    description: "Preparation for the annual day play at AID Noida.",
+    images: [
+      { src: "/event/Updated%20Nov/Preparatipn%20for%20annual%20day%20play%20of%20AID%20Noida/Img-1.jpeg", title: "Preparatipn for annual day play of AID Noida" },
+      { src: "/event/Updated%20Nov/Preparatipn%20for%20annual%20day%20play%20of%20AID%20Noida/Img-2.jpeg", title: "Preparatipn for annual day play of AID Noida" },
+      { src: "/event/Updated%20Nov/Preparatipn%20for%20annual%20day%20play%20of%20AID%20Noida/Img-3.jpeg", title: "Preparatipn for annual day play of AID Noida" },
+      { src: "/event/Updated%20Nov/Preparatipn%20for%20annual%20day%20play%20of%20AID%20Noida/Img-4.jpeg", title: "Preparatipn for annual day play of AID Noida" },
+      { src: "/event/Updated%20Nov/Preparatipn%20for%20annual%20day%20play%20of%20AID%20Noida/Img-5.jpeg", title: "Preparatipn for annual day play of AID Noida" },
+      { src: "/event/Updated%20Nov/Preparatipn%20for%20annual%20day%20play%20of%20AID%20Noida/Img-6.jpeg", title: "Preparatipn for annual day play of AID Noida" },
+      { src: "/event/Updated%20Nov/Preparatipn%20for%20annual%20day%20play%20of%20AID%20Noida/Img-7.jpeg", title: "Preparatipn for annual day play of AID Noida" },
+      { src: "/event/Updated%20Nov/Preparatipn%20for%20annual%20day%20play%20of%20AID%20Noida/Img-8.jpeg", title: "Preparatipn for annual day play of AID Noida" },
+      { src: "/event/Updated%20Nov/Preparatipn%20for%20annual%20day%20play%20of%20AID%20Noida/Img-9.jpeg", title: "Preparatipn for annual day play of AID Noida" },
+      { src: "/event/Updated%20Nov/Preparatipn%20for%20annual%20day%20play%20of%20AID%20Noida/Img-11.jpeg", title: "Preparatipn for annual day play of AID Noida" },
+      { src: "/event/Updated%20Nov/Preparatipn%20for%20annual%20day%20play%20of%20AID%20Noida/Img-12.jpeg", title: "Preparatipn for annual day play of AID Noida" },
+      { src: "/event/Updated%20Nov/Preparatipn%20for%20annual%20day%20play%20of%20AID%20Noida/Img-13.jpeg", title: "Preparatipn for annual day play of AID Noida" },
+    ],
+  },
   "session-at-lotus-krishna-vidya-bhawan-nov-2026": {
     title: "Session at Lotus Krishna Vidya Bhawan",
-    date: "10/11/2026",
+    date: "20/11/2019",
     location: "Lotus Krishna Vidya Bhawan",
     description: "A session at Lotus Krishna Vidya Bhawan.",
     images: [

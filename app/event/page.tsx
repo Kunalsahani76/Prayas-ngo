@@ -13,10 +13,19 @@ import { title } from "node:process";
 
 const events = [
   {
+    image: '/event/Updated%20Nov/Preparatipn%20for%20annual%20day%20play%20of%20AID%20Noida/Img-1.jpeg',
+    imagePosition: 'center',
+    title: 'Preparatipn for annual day play of AID Noida',
+    date: '20/11/2019',
+    location: 'AID Noida',
+    slug: 'preparatipn-for-annual-day-play-of-aid-noida',
+    hasDetails: true,
+  },
+  {
     image: '/event/Updated%20Nov/Session%20at%20Lotus%20Krishna%20Vidya%20Bhawan/Img-1.jpeg',
     imagePosition: 'center',
     title: 'Session at Lotus Krishna Vidya Bhawan',
-    date: '10/11/2026',
+    date: '20/11/2019',
     location: 'Lotus Krishna Vidya Bhawan',
     slug: 'session-at-lotus-krishna-vidya-bhawan-nov-2026',
     hasDetails: true,
